@@ -54,6 +54,9 @@ These tools are designed to help influencers manage and grow their partnerships 
 - **Social Blade**  
   [Link](https://socialblade.com/) – An analytics tool that helps influencers track their social media growth and optimize for brand partnerships.
 
+- **TKMetrics**  
+  [Link](https://tkmetrics.com/) – A TikTok creator search that brands use to find influencers by niche and real recent views, with each creator's published contact details for partnership outreach.
+
 - **Influencity**  
   [Link](https://www.influencity.com/) – Offers tools to analyze influencer metrics, build campaigns, and measure the success of brand collaborations.
 
