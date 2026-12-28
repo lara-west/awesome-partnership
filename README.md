@@ -36,6 +36,9 @@ These are programs run by companies, offering influencers, brands, and small bus
 - **Microsoft Partner Network**  
   [Link](https://partner.microsoft.com/) – Partner with Microsoft to gain access to a broad network of resources and opportunities for growth.
 
+- **Bitpont Referral Program**  
+  [Link](https://www.bitpont.com/referrals/) – Referrers earn 20% of qualifying trading fees Bitpont receives from wallets that accept their invitation.
+
 ---
 
 ## Influencer Partnership Tools
